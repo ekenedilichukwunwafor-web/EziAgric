@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "dist/index.js",
   "scripts": {
-    "dev": "tsx src/index.ts",
-    "build": "npx prisma generate && tsc -p tsconfig.json",
-    "start": "node dist/index.js",
+    "dev": "node init && tsx src/index.ts",
+    "build": "node init && npx prisma generate && tsc -p tsconfig.json",
+    "start": "node init && node dist/index.js",
     "test": "jest --config jest.config.js --forceExit --detectOpenHandles",
     "lint": "eslint src/",
     "postinstall": "npx prisma generate",
@@ -64,7 +64,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@eslint/js": "9.39.5",
+    "@eslint/js": "10.0.1",
     "@pact-foundation/pact": "17.1.4",
     "@types/cors": "2.8.19",
     "@types/express": "5.0.6",
