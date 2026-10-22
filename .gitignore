@@ -3,11 +3,6 @@ node_modules/
 # Any package `dist/` (includes backend TypeScript output)
 dist/
 coverage/
-.env
-.env.staging
-.env.production
-.env.local
-.vscode/
 *.log
 backend/lint-output.txt
 
@@ -30,3 +25,4 @@ gitleaks-report.sarif
 *.tfstate.*
 *.tfplan
 tfplan
+config.bat
